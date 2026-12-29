@@ -1,0 +1,29 @@
+name: VanilaCoreV2
+version: 1.0.0
+main: com.vanilacorev2.VanilaCoreV2
+api-version: "1.21"
+authors:
+  - DeepSeek
+  - ChatGPT
+  - Kenzie
+  - DrNezza
+description: VanilaCoreV2 - /back, /tpa, Auto Restart ActionBar
+
+commands:
+  back:
+    description: Teleport ke lokasi terakhir mati
+    usage: /back
+  tpa:
+    description: Minta teleport ke pemain lain
+    usage: /tpa <player>
+  tpaccept:
+    description: Terima permintaan teleport
+    usage: /tpaccept
+  tpdeny:
+    description: Tolak permintaan teleport
+    usage: /tpdeny
+
+permissions:
+  vanilacorev2.admin:
+    description: Admin permission
+    default: op
